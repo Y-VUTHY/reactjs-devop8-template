@@ -20,7 +20,9 @@ describe('Routing Test About Us', () => {
       </MemoryRouter>
     ); 
     // Assert 
-    expect(screen.getByText(/About Our Team2025/i)).toBeInTheDocument();
+    expect(
+      screen.getByRole('heading', { name: /About Our Team/i })
+    ).toBeInTheDocument();
 
   })
 
